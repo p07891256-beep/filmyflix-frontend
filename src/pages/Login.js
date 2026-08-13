@@ -31,7 +31,7 @@ export default function Login() {
         <input type="password" placeholder="Password" value={password} onChange={(e) => setPassword(e.target.value)} required />
         <button type="submit">Login</button>
         <p>New here? <Link to="/signup">Sign up</Link></p>
-        <a href="http://localhost:8080/oauth2/authorization/google">
+        <a href="https://filmyflix-backend.onrender.com/oauth2/authorization/google">
   <button type="button" style={{ marginTop: '10px', width: '100%' }}>
     Login with Google
   </button>
