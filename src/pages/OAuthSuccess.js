@@ -18,7 +18,7 @@ export default function OAuthSuccess() {
     } else {
       navigate('/login');
     }
-  }, []);
+  }, [login, navigate]);
 
   return <p style={{ color: '#fff', padding: '40px' }}>Logging you in...</p>;
 }
