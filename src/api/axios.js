@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const instance = axios.create({
-  baseURL: 'https://filmyflix-backend.onrender.com/api',
+  baseURL: 'https://filmyflix-production.up.railway.app/api',
 });
 
 instance.interceptors.request.use((config) => {
